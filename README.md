@@ -1,4 +1,4 @@
-## Basic RAG Project
+##  RAG Project
 
 1. Create our Knowledge base 
 2. Document loading 
